@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: https://simple-tool-rental-api.click/status
+method: GET
+order: 1000
